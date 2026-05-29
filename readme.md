@@ -160,5 +160,8 @@ Purpose:
 
 The Power BI dashboard successfully visualizes E-Commerce sales data using KPI cards, bar charts, pie charts, and line charts. The dashboard provides valuable insights into product categories, customer behavior, and shipping methods, enabling effective data-driven analysis.
 
+power bi file link:
+https://drive.google.com/file/d/1xVxztYwD6gTTuJRKHl6URbPTA0BLoiQn/view?usp=sharing
+
 
 
